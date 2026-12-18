@@ -1,0 +1,659 @@
+{
+  "meta": {
+    "homeTitle": "Intelligent parking systems: access, payment and management",
+    "homeDescription": "Integrated access, automation, payment and car park management solutions: hardware, software and digital services in a single ecosystem.",
+    "ogAlt": "Smart car park with automatic barriers, number plate recognition and occupancy signs"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main navigation",
+    "home": "Home",
+    "platform": "Digital platform",
+    "about": "About us",
+    "contact": "Contact",
+    "cta": "Request a quote",
+    "switchTo": "Comută în română",
+    "open": "Open menu",
+    "close": "Close menu",
+    "solutions": {
+      "label": "Solutions",
+      "intro": "From access control to centralised management of multiple sites.",
+      "all": "All solutions"
+    },
+    "products": {
+      "label": "Products",
+      "intro": "Three layers that work together: equipment, software and digital services.",
+      "all": "Product overview",
+      "hardware": "Hardware",
+      "hardwareShort": "Barriers, entry and exit terminals, pay stations, ANPR cameras, signage and monitoring.",
+      "software": "Management software",
+      "softwareShort": "Real-time monitoring, tariffs, season tickets, reports and multi-site administration.",
+      "digital": "Digital services",
+      "digitalShort": "Reservations, mobile payments, digital season tickets, merchant validations and guest access."
+    },
+    "industries": {
+      "label": "Industries",
+      "intro": "The same technology, configured differently for each type of site.",
+      "all": "All industries"
+    }
+  },
+  "footer": {
+    "tagline": "Integrated access, payment and management systems for car parks: equipment, software and digital services.",
+    "company": "Company",
+    "projects": "Projects",
+    "service": "Service and maintenance",
+    "documentation": "Technical documentation",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy"
+  },
+  "hero": {
+    "eyebrow": "Smart parking · hardware, software, digital services",
+    "titleLines": ["We turn", "car parks into", "intelligent systems."],
+    "lead": "Integrated access, automation, payment and management solutions that connect physical infrastructure and digital technology in a single ecosystem.",
+    "ctaExplore": "Explore the solutions",
+    "ctaDemo": "See the demo",
+    "sceneLabel": "Interactive 3D scene: a car park with automatic barriers, number plate recognition cameras, a pay station, charging stations and moving vehicles. The data shown is simulated.",
+    "signLabel": "FREE",
+    "hud": {
+      "free": "Available spaces",
+      "occupancy": "Occupancy rate",
+      "equipment": "Barriers",
+      "gateOpen": "Open · vehicle passing",
+      "gateClosed": "Closed · online",
+      "transaction": "Last transaction",
+      "simulated": "Demo data · simulation"
+    }
+  },
+  "journey": {
+    "eyebrow": "A vehicle's journey, from entry to exit",
+    "sceneLabel": "3D animation synchronised with page scrolling: a car enters the car park, is guided to a free space, parks, pays and exits. The stages are described in the adjacent text.",
+    "signLabel": "FREE",
+    "stepsNav": "Journey stages",
+    "steps": [
+      {
+        "label": "Access",
+        "title": "Automated access, without complications.",
+        "text": "The ANPR camera reads the number plate as the vehicle approaches. The system records the entry and raises the barrier, with no ticket and no prolonged stop."
+      },
+      {
+        "label": "Guidance",
+        "title": "Less time lost. More efficiency.",
+        "text": "Occupancy sensors report the status of every space. The driver sees which spaces are available and is directed to the nearest one, instead of searching the aisles."
+      },
+      {
+        "label": "Management",
+        "title": "The entire infrastructure, in a single system.",
+        "text": "As soon as the vehicle parks, the occupancy rate is updated in the management platform, alongside equipment status and access events."
+      },
+      {
+        "label": "Digital services",
+        "title": "Parking connected to the digital experience.",
+        "text": "Reservations, season tickets, merchant validations and visitor access are managed from the app or the portal, linked to the same number plate."
+      },
+      {
+        "label": "Payment",
+        "title": "Simple, fast and flexible payments.",
+        "text": "The driver chooses how to pay: by phone, by card or at the pay station. The transaction is linked to the parking session and confirmed immediately."
+      },
+      {
+        "label": "Exit",
+        "title": "A seamless experience, from entry to exit.",
+        "text": "At the exit, the system recognises the vehicle, checks the payment and authorises departure. The space becomes available again for the next driver."
+      }
+    ],
+    "ui": {
+      "anprRead": "ANPR read",
+      "accessGranted": "Access granted",
+      "free": "Free",
+      "occupied": "Occupied",
+      "dashboard": "Management platform",
+      "simulated": "Simulation",
+      "occupancy": "spaces occupied",
+      "eventParked": "Vehicle parked ·",
+      "eventEntry": "Entry recorded",
+      "equipment": "Equipment",
+      "online": "Online",
+      "activeSession": "Active session",
+      "reservations": "Reservations",
+      "subscriptions": "Season tickets",
+      "validations": "Digital validations",
+      "visitors": "Visitor access",
+      "visitorPass": "Invitation sent to a visitor",
+      "payment": "Parking payment",
+      "duration": "Duration: {minutes} min · demo tariff",
+      "payPhone": "Phone",
+      "payCard": "Card",
+      "payStation": "Pay station",
+      "paid": "Payment confirmed",
+      "plateRecognised": "Vehicle recognised",
+      "paymentVerified": "Payment verified",
+      "exitGranted": "Exit authorised"
+    }
+  },
+  "demo": {
+    "eyebrow": "Interactive simulator",
+    "title": "Try out a smart car park, directly in your browser.",
+    "lead": "Rotate the scene, select a space, simulate entries, exits, reservations and payments. Every figure in the panel is calculated from the state of the simulation.",
+    "simulated": "Fictional car park · all data is simulated",
+    "simTag": "Simulation",
+    "sceneLabel": "Interactive 3D simulator of a 46-space car park. All actions are also available through the buttons in the adjacent panel.",
+    "signLabel": "FREE",
+    "hint": "Drag to rotate. Click in the scene to enable scroll-wheel zoom, or use the buttons. Click a space to select it.",
+    "view": { "label": "View mode" },
+    "controls": {
+      "play": "Resume simulation",
+      "pause": "Pause simulation",
+      "paused": "Paused",
+      "reset": "Reset simulation",
+      "rotateLeft": "Rotate left",
+      "rotateRight": "Rotate right",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out"
+    },
+    "legend": { "free": "Free", "occupied": "Occupied", "reserved": "Reserved" },
+    "dashboard": "Operations panel",
+    "metrics": {
+      "total": "Total spaces",
+      "free": "Available",
+      "occupied": "Occupied",
+      "reserved": "Reserved",
+      "occupancy": "Occupancy rate",
+      "entries": "Entries",
+      "exits": "Exits",
+      "revenue": "Simulated revenue"
+    },
+    "actions": {
+      "title": "Actions",
+      "entry": "Simulate an entry",
+      "exit": "Simulate an exit",
+      "openEntry": "Open entry barrier",
+      "closeEntry": "Close entry barrier",
+      "openExit": "Open exit barrier",
+      "closeExit": "Close exit barrier",
+      "anpr": "Simulate an ANPR read",
+      "freeFlow": "Free Flow mode",
+      "freeFlowHint": "Barriers raised, identification by number plate, automatic payment on exit.",
+      "auto": "Automatic traffic",
+      "autoHint": "Vehicles arrive and leave on their own."
+    },
+    "anprResult": "Last read: {gate} · list: {list}",
+    "gates": { "entry": "entry", "exit": "exit" },
+    "lists": { "visitor": "visitor", "subscriber": "season ticket holder", "reservation": "reservation" },
+    "notice": {
+      "full": "There are no spaces available.",
+      "laneBusy": "The access lane is busy. Try again in a few seconds.",
+      "noVehicle": "No parked vehicle is able to leave.",
+      "noVehicleAtCamera": "No vehicle within range of the entry camera. Simulate an entry first."
+    },
+    "bay": {
+      "title": "Selected space",
+      "deselect": "Deselect space",
+      "empty": "Select a space in the scene or from the list to reserve it or to simulate a payment or an exit.",
+      "pick": "Choose a space",
+      "incoming": "Vehicle on its way to the space",
+      "plate": "Number plate",
+      "duration": "Duration",
+      "due": "Amount due",
+      "subscriber": "Season ticket",
+      "paid": "Paid",
+      "reserve": "Reserve space",
+      "cancel": "Cancel reservation",
+      "method": "Payment method",
+      "pay": "Pay",
+      "exit": "Simulate vehicle exit",
+      "tariff": "Demo tariff: 5 lei for the first hour, 3 lei for each hour started. One real second corresponds to one simulated minute."
+    },
+    "methods": {
+      "mobile": "Phone",
+      "card": "Card",
+      "paystation": "Pay station",
+      "exit-card": "Card at exit",
+      "account": "Account · Free Flow",
+      "subscription": "Season ticket"
+    },
+    "log": { "title": "Event log", "empty": "No events yet. Simulate an entry." },
+    "events": {
+      "anpr-entry": "ANPR entry: {plate}",
+      "anpr-exit": "ANPR exit: {plate}",
+      "gate-open": "The {gate} barrier opened for {plate}",
+      "parked": "{plate} parked in {bay}",
+      "left": "{plate} left the car park",
+      "payment": "Payment {amount} lei · {method} · {plate}",
+      "reserved": "Space {bay} has been reserved",
+      "reservation-cancelled": "The reservation for {bay} has been cancelled",
+      "exit-requested": "{plate} is leaving {bay}",
+      "free-flow-on": "Free Flow mode has been enabled",
+      "free-flow-off": "Free Flow mode has been disabled",
+      "lot-full": "Car park full: entry refused",
+      "no-vehicle": "No vehicle available for this action"
+    },
+    "hotspots": {
+      "label": "Equipment in the scene",
+      "empty": "Select a piece of equipment, in the scene or from the list, to see what it does.",
+      "barrier": {
+        "title": "Entry barrier",
+        "text": "Physically controls access to the lane. It rises once the vehicle has been identified and closes after it has passed. The operator can also open it manually from the software."
+      },
+      "terminal": {
+        "title": "Entry terminal",
+        "text": "The driver's point of interaction when automatic identification is not enough: it reads cards and QR codes, can issue tickets and connects to the control room via intercom."
+      },
+      "anpr": {
+        "title": "ANPR/LPR camera",
+        "text": "Reads the number plate and passes it to the system, which checks it against season tickets, reservations and open sessions. The number plate becomes the vehicle's credential."
+      },
+      "paystation": {
+        "title": "Pay station",
+        "text": "Allows parking to be paid for before returning to the vehicle. The payment methods available are determined by the project configuration."
+      },
+      "sign": {
+        "title": "Digital sign",
+        "text": "Displays the number of free spaces, calculated from entries, exits and sensor status. The value in the scene is the actual number of available spaces in the simulation."
+      },
+      "sensor": {
+        "title": "Occupancy sensor",
+        "text": "Detects the presence of a vehicle in the space and indicates its status: green for free, red for occupied. The data feeds guidance and occupancy statistics."
+      },
+      "ev": {
+        "title": "EV charging station",
+        "text": "Spaces with charging can be included in the same platform, so that their occupancy and access are tracked together with the rest of the car park."
+      },
+      "exit": {
+        "title": "Exit barrier",
+        "text": "At the exit, the system recognises the vehicle and checks whether the session has been paid. If payment is outstanding, it can be made on the spot, depending on the equipment installed."
+      }
+    }
+  },
+  "ecosystem": {
+    "eyebrow": "The parking ecosystem",
+    "title": "Three layers that work as a single system.",
+    "hardware": {
+      "name": "Hardware",
+      "short": "The equipment in the lane and in the car park that drivers interact with.",
+      "title": "Infrastructure designed for continuous operation, adaptable to different configurations and traffic volumes.",
+      "list": ["Automatic barriers", "Entry and exit terminals", "Pay stations", "Number plate recognition cameras", "Card and QR code readers", "Intercom systems", "Digital signs", "Monitoring equipment"],
+      "tablist": "Equipment categories",
+      "modelNote": "Illustrative 3D model · does not represent a specific product",
+      "items": {
+        "barrier": {
+          "name": "Automatic barriers",
+          "text": "The barrier physically controls passage through the lane. It is operated by the terminal or the software, opens once the vehicle has been identified and indicates its status with light indicators.",
+          "labels": ["Drive unit", "Arm with reflective strips", "Status indicator", "Housing"]
+        },
+        "terminal": {
+          "name": "Entry and exit terminals",
+          "text": "The terminal brings together the identification methods available in the lane: ticket, card, QR code or number plate. It includes a display for instructions and an intercom for remote assistance.",
+          "labels": ["Display", "QR and card reader", "Intercom", "Ticket slot"]
+        },
+        "paystation": {
+          "name": "Pay stations",
+          "text": "The pay station calculates the tariff based on the duration and accepts the payment methods configured for the project. The payment is linked to the session, so that the exit takes place without an additional stop.",
+          "labels": ["Operating screen", "Contactless payment", "Cash", "Receipt and change"]
+        },
+        "anpr": {
+          "name": "ANPR/LPR cameras",
+          "text": "The camera reads the number plate at entry and at exit. The number plate links together access, the parking session, payment and the vehicle's entitlements, such as a season ticket or a reservation.",
+          "labels": ["Lens", "IR illuminator", "Mounting pole"]
+        },
+        "signage": {
+          "name": "Digital signs",
+          "text": "The signs at the entrance and along the route display the available spaces and the direction to them. The values come from the management system and are updated as occupancy changes.",
+          "labels": ["Parking symbol", "Free spaces display", "Base"]
+        },
+        "monitoring": {
+          "name": "Space monitoring",
+          "text": "Sensors detect the presence of a vehicle in each space, and light indicators show from a distance where a space is free. The same data feeds guidance and occupancy reports.",
+          "labels": ["Light indicator", "Presence sensor", "Space marking"]
+        }
+      }
+    },
+    "software": {
+      "name": "Management software",
+      "short": "The platform from which the operator sees and controls all activity.",
+      "title": "Operational data turned into better decisions.",
+      "features": [
+        "Centralised car park administration",
+        "Real-time monitoring",
+        "Tariff configuration",
+        "Management of season tickets and access rights",
+        "Equipment status monitoring",
+        "Financial reports",
+        "Occupancy analysis",
+        "Multi-site administration",
+        "API integrations"
+      ],
+      "note": "The deployment model, cloud or on-premises, and the integrations available are determined for each project.",
+      "cta": "See the products",
+      "dashboard": {
+        "title": "Management dashboard · demo",
+        "simulated": "Simulation",
+        "occupancy": "Occupancy rate",
+        "free": "Free spaces",
+        "entries": "Entries",
+        "exits": "Exits",
+        "revenue": "Revenue",
+        "chart": "Occupancy over time",
+        "chartLabel": "Chart of the simulated occupancy rate. Current value: {value}%.",
+        "transactions": "Recent transactions",
+        "colPlate": "Number plate",
+        "colMethod": "Method",
+        "colAmount": "Amount",
+        "noTransactions": "No transactions yet",
+        "map": "Occupancy map",
+        "equipment": "Equipment status",
+        "entryBarrier": "Entry barrier",
+        "exitBarrier": "Exit barrier",
+        "anpr": "ANPR · last read",
+        "payStation": "Pay station",
+        "open": "open",
+        "closed": "closed",
+        "active": "active"
+      }
+    },
+    "digital": {
+      "name": "Digital services",
+      "short": "The channels through which drivers and partners use the car park remotely.",
+      "title": "A digital experience that connects drivers, operators and the parking infrastructure.",
+      "features": [
+        { "title": "Online reservation", "text": "The driver secures a space before arrival and receives a digital credential: a QR code or the number plate." },
+        { "title": "Mobile payments", "text": "Parking is paid for by phone before exit, with immediate confirmation." },
+        { "title": "Digital season tickets", "text": "Season tickets are purchased, renewed and managed online, according to the rules set by the operator." },
+        { "title": "Business accounts", "text": "Companies manage the vehicles and users covered by their contract themselves." },
+        { "title": "Merchant validations", "text": "Shops and partners grant discounts or free parking to customers from the portal, without paper vouchers." },
+        { "title": "Hotel guest access", "text": "Reception issues a digital permit valid for the length of the stay, sent to the guest by email." },
+        { "title": "Visitor management", "text": "The host registers the visitor in advance, and the visitor enters using the invitation received." },
+        { "title": "Notifications and confirmations", "text": "Reservation and payment confirmations reach the driver immediately after the transaction." },
+        { "title": "Mobile service integration", "text": "The services can be connected to existing apps and systems, depending on the project." }
+      ],
+      "cta": "Discover the digital platform",
+      "phone": {
+        "label": "Illustration: two mobile app screens, one for reserving a space and one showing an access permit in the form of a QR code.",
+        "demo": "Demo",
+        "booking": "Reservation",
+        "bookingTitle": "City centre car park",
+        "arrival": "Arrival",
+        "departure": "Departure",
+        "plate": "Vehicle",
+        "confirm": "Confirm reservation",
+        "pass": "Visitor permit",
+        "passTitle": "1-day access",
+        "valid": "Valid today"
+      }
+    }
+  },
+  "industriesSection": {
+    "eyebrow": "Industries",
+    "title": "Every site has its own rhythm.",
+    "lead": "An airport, a hospital and a logistics centre use parking in different ways. Choose a sector to see how the configuration changes and which solutions become relevant.",
+    "tablist": "Industry selector",
+    "planLabel": "Schematic site plan for: {name}",
+    "legend": { "free": "Free space", "occupied": "Occupied space", "equipment": "Control point", "note": "Illustrative plan" },
+    "solutions": "Relevant solutions",
+    "more": "Details for this sector"
+  },
+  "benefits": {
+    "eyebrow": "Benefits",
+    "title": "What changes in day-to-day operations.",
+    "lead": "Actual results depend on the site, the traffic and the configuration chosen. These are the changes we aim for in every project.",
+    "items": [
+      { "title": "Automation of repetitive processes", "text": "Issuing tickets, checking season tickets and opening barriers no longer depend on an operator being present at every lane." },
+      { "title": "Less time at access and payment", "text": "Identification by number plate and payment made before exit shorten stops at the barriers." },
+      { "title": "Visibility of activity", "text": "Occupancy, transactions and equipment status are visible in one place, as they happen." },
+      { "title": "Efficient use of spaces", "text": "Guidance and reservations direct vehicles to free spaces and reveal underused areas." },
+      { "title": "Centralised administration", "text": "Tariffs, access rights and reports are managed from a single platform, including across multiple sites." },
+      { "title": "Optimised operations", "text": "Remote assistance and equipment alerts help the team to step in where it is needed." },
+      { "title": "Infrastructure that grows with the project", "text": "Lanes, zones, payment methods or digital services can be added without replacing the core system." },
+      { "title": "A better experience for drivers", "text": "Clear instructions, more ways to pay and fewer situations in which the driver is left stuck at the barrier." }
+    ]
+  },
+  "configurator": {
+    "eyebrow": "Solution configurator",
+    "title": "Find out which components your car park needs.",
+    "lead": "Nine short questions about the site. At the end you receive an indicative recommendation, which you can send together with a request for a quote.",
+    "disclaimer": "The recommendation is indicative and does not include prices. The final configuration is determined after a site assessment.",
+    "progress": "Question {current} of {total}",
+    "back": "Back",
+    "next": "Continue",
+    "restart": "Start again",
+    "questions": {
+      "type": {
+        "title": "What type of car park do you manage?",
+        "options": [
+          { "id": "retail", "label": "Shopping centre" },
+          { "id": "airport", "label": "Airport or intermodal hub" },
+          { "id": "hotel", "label": "Hotel" },
+          { "id": "office", "label": "Office building" },
+          { "id": "residential", "label": "Residential complex" },
+          { "id": "hospital", "label": "Hospital" },
+          { "id": "public", "label": "Public or municipal car park" },
+          { "id": "logistics", "label": "Logistics centre" },
+          { "id": "other", "label": "Other type" }
+        ]
+      },
+      "size": {
+        "title": "How many parking spaces are there?",
+        "options": [
+          { "id": "s", "label": "Under 100" },
+          { "id": "m", "label": "100 – 500" },
+          { "id": "l", "label": "500 – 1,500" },
+          { "id": "xl", "label": "Over 1,500" }
+        ]
+      },
+      "lanes": {
+        "title": "How many entries and exits are available?",
+        "hint": "Count the lanes, not the access points.",
+        "options": [
+          { "id": "few", "label": "1 – 2 lanes" },
+          { "id": "some", "label": "3 – 6 lanes" },
+          { "id": "many", "label": "Over 6 lanes" }
+        ]
+      },
+      "existing": {
+        "title": "Is there equipment already installed?",
+        "options": [
+          { "id": "no", "label": "No, it is a new project" },
+          { "id": "partial", "label": "Yes, we want to extend it" },
+          { "id": "yes", "label": "Yes, we want to replace it" }
+        ]
+      },
+      "anpr": {
+        "title": "Is number plate recognition required?",
+        "options": [
+          { "id": "yes", "label": "Yes, for all vehicles" },
+          { "id": "partial", "label": "Only for season ticket holders" },
+          { "id": "no", "label": "No" }
+        ]
+      },
+      "barrierFree": {
+        "title": "Do you want barrier-free parking?",
+        "hint": "Barrier-free operation depends on local legislation.",
+        "options": [
+          { "id": "yes", "label": "Yes" },
+          { "id": "no", "label": "No, we are keeping the barriers" },
+          { "id": "unsure", "label": "We do not know yet" }
+        ]
+      },
+      "payments": {
+        "title": "Which payment methods are required?",
+        "hint": "You can choose more than one.",
+        "options": [
+          { "id": "cash", "label": "Cash at the pay station" },
+          { "id": "card", "label": "Card" },
+          { "id": "mobile", "label": "Payment by phone" },
+          { "id": "online", "label": "Online payment in advance" },
+          { "id": "validation", "label": "Merchant validations" }
+        ]
+      },
+      "digital": {
+        "title": "Do you need reservations and season tickets?",
+        "options": [
+          { "id": "both", "label": "Both" },
+          { "id": "reservations", "label": "Reservations only" },
+          { "id": "subscriptions", "label": "Season tickets only" },
+          { "id": "none", "label": "Neither" }
+        ]
+      },
+      "sites": {
+        "title": "Do you manage one site or several?",
+        "options": [
+          { "id": "single", "label": "A single site" },
+          { "id": "multiple", "label": "Multiple sites" }
+        ]
+      }
+    },
+    "result": {
+      "eyebrow": "Indicative recommendation",
+      "title": "Based on your answers, these are the components to consider.",
+      "solutions": "Relevant solutions",
+      "components": "Components and services",
+      "disclaimer": "This list is a starting point for discussion, not a quote. It does not include prices.",
+      "send": "Send the configuration and request a quote",
+      "formTitle": "Your contact details"
+    },
+    "components": {
+      "anprCameras": "ANPR/LPR cameras",
+      "signage": "Signage and digital signs",
+      "barriers": "Automatic barriers",
+      "terminals": "Entry and exit terminals",
+      "intercom": "Intercom",
+      "readers": "Card and QR code readers",
+      "payStations": "Pay stations",
+      "mobilePayment": "Mobile and online payment",
+      "validations": "Merchant validation portal",
+      "reservations": "Reservation platform",
+      "subscriptions": "Digital season tickets",
+      "management": "Management software",
+      "multiSite": "Multi-site administration",
+      "guidance": "Guidance and occupancy sensors",
+      "guestAccess": "Digital guest access"
+    },
+    "notes": {
+      "legal": "Barrier-free operation, with the pursuit of outstanding payments, can only be applied where local legislation allows it. This is checked at the start of the project.",
+      "compare": "We can present a comparison of the barrier-based option and the Free Flow option for your site.",
+      "audit": "Compatibility with existing equipment is confirmed only after an on-site technical assessment.",
+      "lanes": "For a large number of lanes, equipment sizing starts from an analysis of traffic flows."
+    }
+  },
+  "form": {
+    "label": "Quote request form",
+    "name": "Name",
+    "company": "Company",
+    "email": "Email",
+    "phone": "Phone",
+    "projectType": "Project type",
+    "spaces": "Approximate number of spaces",
+    "message": "Message",
+    "configuration": "Configuration submitted",
+    "choose": "Choose",
+    "projectTypes": ["New car park", "Upgrade of an existing car park", "Extension of the current system", "Digital services", "Service and maintenance", "Something else"],
+    "sizes": ["Under 100", "100 – 500", "500 – 1,500", "Over 1,500"],
+    "consent": "I agree to the processing of my data for the purpose of preparing a reply, in accordance with the",
+    "privacyLink": "Privacy policy",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "required": "Fields marked with * are required.",
+    "sentTitle": "Your request has been sent.",
+    "sentText": "Thank you. We will reply to the email address you provided.",
+    "errors": {
+      "validation": "Check the marked fields: name, company, a valid email address, message and consent are required.",
+      "not_configured": "The form cannot send messages at the moment because the email service has not yet been configured. Your message was NOT sent.",
+      "network": "The connection failed and the message was not sent. Check your internet connection and try again.",
+      "send_failed": "The message could not be sent. Try again in a few minutes."
+    }
+  },
+  "cta": {
+    "title": "Talk to us about your car park.",
+    "text": "Tell us what you manage and what you want to change. We will come back with a proposed configuration and the next steps.",
+    "primary": "Request a quote",
+    "secondary": "See the solutions"
+  },
+  "common": {
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "overview": "Solution overview",
+    "howItWorks": "How it works",
+    "features": "Key features",
+    "benefits": "Operational benefits",
+    "equipment": "Associated equipment",
+    "industries": "Relevant industries",
+    "related": "Related solutions",
+    "context": "The context",
+    "challenges": "Common challenges",
+    "approach": "How we respond",
+    "solutionsFor": "Suitable solutions",
+    "readMore": "Details",
+    "note": "Note",
+    "ctaConsult": "Request a consultation",
+    "illustrative": "Illustrative plan",
+    "equipmentNames": {
+      "barrier": "Automatic barriers",
+      "entry-terminal": "Entry terminals",
+      "exit-terminal": "Exit terminals",
+      "pay-station": "Pay stations",
+      "anpr-camera": "ANPR/LPR cameras",
+      "reader": "Card and QR readers",
+      "intercom": "Intercom",
+      "signage": "Digital signs",
+      "bay-sensor": "Occupancy sensors",
+      "ev-charger": "EV charging stations",
+      "validator": "Validators",
+      "handheld": "Handheld terminals"
+    }
+  },
+  "pages": {
+    "solutions": {
+      "metaTitle": "Smart parking solutions",
+      "metaDescription": "Twelve solutions for access control, payment, guidance and car park management, from PARCS and Free Flow to centralised cloud management.",
+      "eyebrow": "Solutions",
+      "title": "Twelve solutions, a single ecosystem.",
+      "lead": "Each solution addresses a specific operational need and can be combined with the others as the car park evolves."
+    },
+    "industries": {
+      "metaTitle": "Parking solutions by industry",
+      "metaDescription": "Parking systems configured for airports, shopping centres, hotels, offices, hospitals, municipalities, logistics and other sectors.",
+      "eyebrow": "Industries",
+      "title": "Configured for the way the site operates.",
+      "lead": "User types, traffic peaks and access rules differ from one sector to another. The solution adapts to them."
+    },
+    "products": {
+      "metaTitle": "Products: hardware and management software",
+      "metaDescription": "Access and payment equipment, car park management software and digital services, presented through a 3D model and a demo dashboard.",
+      "eyebrow": "Products",
+      "title": "Equipment, software and services that work together.",
+      "lead": "The portfolio covers the whole chain: what happens in the lane, what the operator sees and what the driver can do from a phone."
+    },
+    "platform": {
+      "metaTitle": "Digital platform for car parks",
+      "metaDescription": "Online reservations, mobile payments, digital season tickets, merchant validations and guest access, connected to the car park management system.",
+      "eyebrow": "Digital platform",
+      "title": "The car park, available before the driver reaches the barrier.",
+      "lead": "Digital services move reservation, payment and season ticket management outside the car park, while staying connected to the equipment on site.",
+      "audiencesTitle": "Who uses the platform",
+      "audiences": [
+        { "title": "Drivers", "text": "They reserve, pay and manage their season ticket without depending on a counter or a pay station." },
+        { "title": "Operators", "text": "They set the rules, tariffs and availability and track usage from the management platform." },
+        { "title": "Partners", "text": "Merchants, hotels and companies grant validations and manage access for their customers, guests and employees." }
+      ],
+      "note": "The availability of each service and of the mobile apps is confirmed for each project."
+    },
+    "contact": {
+      "metaTitle": "Contact and quote request",
+      "metaDescription": "Send us the details of your parking project and receive a proposed configuration.",
+      "eyebrow": "Contact",
+      "title": "Tell us about your project.",
+      "lead": "The more we know about the site, the more precise our reply will be.",
+      "detailsTitle": "Contact details",
+      "detailsPending": "The company's identification and contact details will be published here once confirmed.",
+      "nextTitle": "What happens next",
+      "next": ["We review the information received.", "We contact you for clarifications and, where appropriate, for a site visit.", "You receive a proposed configuration and a quote."],
+      "configuratorHint": "Not sure yet what you need?",
+      "configuratorLink": "Use the solution configurator"
+    },
+    "notFound": {
+      "title": "Page not found.",
+      "text": "The address does not exist or has been moved.",
+      "back": "Back to the home page"
+    }
+  }
+}

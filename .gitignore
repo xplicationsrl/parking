@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# testare și capturi
+/test-results/
+/playwright-report/
+/shots/
+!.env.example
+
+# export static
+/out/
+/.pages-stash/

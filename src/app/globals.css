@@ -1,26 +1,271 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: #0b1017;
+  --color-surface: #141d28;
+  --color-line: #233040;
+  --color-fg: #f5f7fa;
+  --color-muted: #94a3b8;
+  --color-accent: #00d4ff;
+  --color-free: #22c55e;
+  --color-busy: #ef4444;
+  --color-hold: #f5b83d;
+  --color-paper: #f4f6f8;
+  --color-paper-ink: #0b1017;
+  --color-paper-muted: #4b5a6b;
+  --color-paper-line: #d9dfe6;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --breakpoint-3xl: 1800px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: #0b1017;
+  color-scheme: dark;
+  scroll-padding-top: 5rem;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0b1017;
+  color: #f5f7fa;
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  text-rendering: optimizeLegibility;
+}
+
+@layer base {
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+}
+
+:focus-visible {
+  outline: 2px solid #00d4ff;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: #00d4ff;
+  color: #0b1017;
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  .paper .eyebrow {
+    color: #0a6e86;
+  }
+  .h-display {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(2.5rem, 5.6vw, 5.25rem);
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+  }
+  .h-section {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(2rem, 4.2vw, 3.75rem);
+    line-height: 1.03;
+    letter-spacing: -0.035em;
+  }
+  .h-sub {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(1.35rem, 2vw, 1.75rem);
+    line-height: 1.15;
+  }
+  .lead {
+    font-size: clamp(1.05rem, 1.35vw, 1.25rem);
+    line-height: 1.55;
+    color: var(--color-muted);
+  }
+  .paper {
+    background: var(--color-paper);
+    color: var(--color-paper-ink);
+  }
+  .paper .lead,
+  .paper .text-muted {
+    color: var(--color-paper-muted);
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0 1.4rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    white-space: nowrap;
+    transition:
+      background-color 0.2s,
+      color 0.2s,
+      border-color 0.2s,
+      transform 0.2s;
+  }
+  .btn:active {
+    transform: scale(0.98);
+  }
+  .btn-primary {
+    background: var(--color-accent);
+    color: #04141a;
+  }
+  .btn-primary:hover {
+    background: #5fe4ff;
+  }
+  .btn-ghost {
+    border: 1px solid rgb(255 255 255 / 0.22);
+    color: var(--color-fg);
+  }
+  .btn-ghost:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+  .paper .btn-ghost {
+    border-color: rgb(11 16 23 / 0.25);
+    color: var(--color-paper-ink);
+  }
+  .paper .btn-ghost:hover {
+    border-color: var(--color-paper-ink);
+    background: var(--color-paper-ink);
+    color: var(--color-paper);
+  }
+  .paper .btn-primary {
+    background: var(--color-paper-ink);
+    color: var(--color-paper);
+  }
+  .paper .btn-primary:hover {
+    background: #1d2a3a;
+  }
+  .sim-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-hold);
+  }
+  .sim-tag::before {
+    content: "";
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  .panel {
+    background: rgb(20 29 40 / 0.86);
+    border: 1px solid rgb(255 255 255 / 0.08);
+    border-radius: 14px;
+    backdrop-filter: blur(10px);
+  }
+  .rule {
+    border-top: 1px solid rgb(255 255 255 / 0.1);
+  }
+  .paper .rule {
+    border-color: var(--color-paper-line);
+  }
+  .num {
+    font-family: var(--font-display);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.03em;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+}
+.no-js .reveal,
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Pornesc de la o opacitate minimă, nu de la 0: textul este astfel pictat de la
+   primul cadru și contează imediat pentru Largest Contentful Paint. */
+@keyframes hero-rise {
+  from {
+    opacity: 0.01;
+    transform: translateY(45%);
+  }
+}
+@keyframes hero-fade {
+  from {
+    opacity: 0.01;
+    transform: translateY(18px);
+  }
+}
+.hero-line {
+  animation: hero-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+.hero-fade {
+  animation: hero-fade 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+@keyframes flow-pulse {
+  from {
+    left: 0;
+    opacity: 0;
+  }
+  8%,
+  92% {
+    opacity: 1;
+  }
+  to {
+    left: calc(100% - 4rem);
+    opacity: 0;
+  }
+}
+.flow-pulse {
+  animation: flow-pulse 5s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow-pulse {
+    display: none;
+  }
 }

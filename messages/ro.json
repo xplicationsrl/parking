@@ -1,0 +1,659 @@
+{
+  "meta": {
+    "homeTitle": "Sisteme inteligente de parcare: acces, plată și management",
+    "homeDescription": "Soluții integrate de acces, automatizare, plată și management al parcărilor: hardware, software și servicii digitale într-un singur ecosistem.",
+    "ogAlt": "Parcare inteligentă cu bariere automate, recunoaștere a numerelor și indicatori de ocupare"
+  },
+  "nav": {
+    "skip": "Sari la conținut",
+    "main": "Navigație principală",
+    "home": "Acasă",
+    "platform": "Platformă digitală",
+    "about": "Despre noi",
+    "contact": "Contact",
+    "cta": "Solicită o ofertă",
+    "switchTo": "Switch to English",
+    "open": "Deschide meniul",
+    "close": "Închide meniul",
+    "solutions": {
+      "label": "Soluții",
+      "intro": "De la controlul accesului la managementul centralizat al mai multor locații.",
+      "all": "Toate soluțiile"
+    },
+    "products": {
+      "label": "Produse",
+      "intro": "Trei straturi care lucrează împreună: echipamente, software și servicii digitale.",
+      "all": "Prezentarea produselor",
+      "hardware": "Hardware",
+      "hardwareShort": "Bariere, terminale de intrare și ieșire, automate de plată, camere ANPR, semnalizare și monitorizare.",
+      "software": "Software de management",
+      "softwareShort": "Monitorizare în timp real, tarife, abonamente, rapoarte și administrarea mai multor locații.",
+      "digital": "Servicii digitale",
+      "digitalShort": "Rezervări, plăți mobile, abonamente digitale, validări pentru comercianți și acces pentru oaspeți."
+    },
+    "industries": {
+      "label": "Industrii",
+      "intro": "Aceeași tehnologie, configurată diferit pentru fiecare tip de locație.",
+      "all": "Toate industriile"
+    }
+  },
+  "footer": {
+    "tagline": "Sisteme integrate de acces, plată și management pentru parcări: echipamente, software și servicii digitale.",
+    "company": "Companie",
+    "projects": "Proiecte",
+    "service": "Service și mentenanță",
+    "documentation": "Documentație tehnică",
+    "rights": "Toate drepturile rezervate.",
+    "privacy": "Politica de confidențialitate",
+    "cookies": "Politica de cookies"
+  },
+  "hero": {
+    "eyebrow": "Smart parking · hardware, software, servicii digitale",
+    "titleLines": ["Transformăm", "parcările în sisteme", "inteligente."],
+    "lead": "Soluții integrate de acces, automatizare, plată și management care conectează infrastructura fizică și tehnologia digitală într-un singur ecosistem.",
+    "ctaExplore": "Explorează soluțiile",
+    "ctaDemo": "Vezi demonstrația",
+    "sceneLabel": "Scenă 3D interactivă: o parcare cu bariere automate, camere de recunoaștere a numerelor, automat de plată, stații de încărcare și vehicule în mișcare. Datele afișate sunt simulate.",
+    "signLabel": "LIBER",
+    "hud": {
+      "free": "Locuri disponibile",
+      "occupancy": "Grad de ocupare",
+      "equipment": "Bariere",
+      "gateOpen": "Deschisă · în tranzit",
+      "gateClosed": "Închise · online",
+      "transaction": "Ultima tranzacție",
+      "simulated": "Date demonstrative · simulare"
+    }
+  },
+  "journey": {
+    "eyebrow": "Parcursul unui vehicul, de la intrare la ieșire",
+    "sceneLabel": "Animație 3D sincronizată cu derularea paginii: un automobil intră în parcare, este ghidat către un loc liber, parchează, plătește și iese. Etapele sunt descrise în textul alăturat.",
+    "signLabel": "LIBER",
+    "stepsNav": "Etapele parcursului",
+    "steps": [
+      {
+        "label": "Acces",
+        "title": "Acces automatizat, fără complicații.",
+        "text": "Camera ANPR citește numărul de înmatriculare pe măsură ce vehiculul se apropie. Sistemul înregistrează intrarea și ridică bariera, fără tichet și fără oprire prelungită."
+      },
+      {
+        "label": "Ghidare",
+        "title": "Mai puțin timp pierdut. Mai multă eficiență.",
+        "text": "Senzorii de ocupare raportează starea fiecărui loc. Șoferul vede locurile disponibile și este îndrumat către cel mai apropiat, în loc să caute pe culoare."
+      },
+      {
+        "label": "Management",
+        "title": "Întreaga infrastructură, într-un singur sistem.",
+        "text": "În momentul în care vehiculul parchează, gradul de ocupare se actualizează în platforma de management, alături de starea echipamentelor și de evenimentele de acces."
+      },
+      {
+        "label": "Servicii digitale",
+        "title": "Parcarea conectată la experiența digitală.",
+        "text": "Rezervările, abonamentele, validările oferite de comercianți și accesul vizitatorilor sunt gestionate din aplicație sau din portal, legate de același număr de înmatriculare."
+      },
+      {
+        "label": "Plată",
+        "title": "Plăți simple, rapide și flexibile.",
+        "text": "Șoferul alege cum plătește: de pe telefon, cu cardul sau la automatul de plată. Tranzacția este asociată sesiunii de parcare și confirmată imediat."
+      },
+      {
+        "label": "Ieșire",
+        "title": "O experiență fluidă, de la intrare până la ieșire.",
+        "text": "La ieșire, sistemul recunoaște vehiculul, verifică plata și autorizează plecarea. Locul devine din nou disponibil pentru următorul șofer."
+      }
+    ],
+    "ui": {
+      "anprRead": "Citire ANPR",
+      "accessGranted": "Acces permis",
+      "free": "Libere",
+      "occupied": "Ocupate",
+      "dashboard": "Platformă de management",
+      "simulated": "Simulare",
+      "occupancy": "locuri ocupate",
+      "eventParked": "Vehicul parcat ·",
+      "eventEntry": "Intrare înregistrată",
+      "equipment": "Echipamente",
+      "online": "Online",
+      "activeSession": "Sesiune activă",
+      "reservations": "Rezervări",
+      "subscriptions": "Abonamente",
+      "validations": "Validări digitale",
+      "visitors": "Acces vizitatori",
+      "visitorPass": "Invitație trimisă unui vizitator",
+      "payment": "Plată parcare",
+      "duration": "Durată: {minutes} min · tarif demonstrativ",
+      "payPhone": "Telefon",
+      "payCard": "Card",
+      "payStation": "Automat de plată",
+      "paid": "Plată confirmată",
+      "plateRecognised": "Vehicul recunoscut",
+      "paymentVerified": "Plată verificată",
+      "exitGranted": "Ieșire autorizată"
+    }
+  },
+  "demo": {
+    "eyebrow": "Simulator interactiv",
+    "title": "Testați o parcare inteligentă, direct în browser.",
+    "lead": "Rotiți scena, selectați un loc, simulați intrări, ieșiri, rezervări și plăți. Fiecare indicator din panou este calculat din starea simulării.",
+    "simulated": "Parcare fictivă · toate datele sunt simulate",
+    "simTag": "Simulare",
+    "sceneLabel": "Simulator 3D interactiv al unei parcări cu 46 de locuri. Toate acțiunile sunt disponibile și prin butoanele din panoul alăturat.",
+    "signLabel": "LIBER",
+    "hint": "Trageți pentru a roti. Faceți clic în scenă pentru a activa zoomul cu rotița, sau folosiți butoanele. Faceți clic pe un loc pentru a-l selecta.",
+    "view": { "label": "Mod de vizualizare" },
+    "controls": {
+      "play": "Reia simularea",
+      "pause": "Pune simularea pe pauză",
+      "paused": "Pauză",
+      "reset": "Resetează simularea",
+      "rotateLeft": "Rotește la stânga",
+      "rotateRight": "Rotește la dreapta",
+      "zoomIn": "Mărește",
+      "zoomOut": "Micșorează"
+    },
+    "legend": { "free": "Liber", "occupied": "Ocupat", "reserved": "Rezervat" },
+    "dashboard": "Panou operațional",
+    "metrics": {
+      "total": "Total locuri",
+      "free": "Disponibile",
+      "occupied": "Ocupate",
+      "reserved": "Rezervate",
+      "occupancy": "Grad de ocupare",
+      "entries": "Intrări",
+      "exits": "Ieșiri",
+      "revenue": "Venituri simulate"
+    },
+    "actions": {
+      "title": "Acțiuni",
+      "entry": "Simulează o intrare",
+      "exit": "Simulează o ieșire",
+      "openEntry": "Deschide bariera de intrare",
+      "closeEntry": "Închide bariera de intrare",
+      "openExit": "Deschide bariera de ieșire",
+      "closeExit": "Închide bariera de ieșire",
+      "anpr": "Simulează citirea ANPR",
+      "freeFlow": "Mod Free Flow",
+      "freeFlowHint": "Bariere ridicate, identificare după număr, plată automată la ieșire.",
+      "auto": "Trafic automat",
+      "autoHint": "Vehiculele sosesc și pleacă singure."
+    },
+    "anprResult": "Ultima citire: {gate} · listă: {list}",
+    "gates": { "entry": "intrare", "exit": "ieșire" },
+    "lists": { "visitor": "vizitator", "subscriber": "abonat", "reservation": "rezervare" },
+    "notice": {
+      "full": "Nu mai există locuri disponibile.",
+      "laneBusy": "Banda de acces este ocupată. Încercați din nou în câteva secunde.",
+      "noVehicle": "Niciun vehicul parcat care să poată pleca.",
+      "noVehicleAtCamera": "Niciun vehicul în raza camerei de intrare. Simulați mai întâi o intrare."
+    },
+    "bay": {
+      "title": "Loc selectat",
+      "deselect": "Deselectează locul",
+      "empty": "Selectați un loc din scenă sau din listă pentru a-l rezerva, a simula o plată sau o ieșire.",
+      "pick": "Alegeți un loc",
+      "incoming": "Vehicul în drum spre loc",
+      "plate": "Număr",
+      "duration": "Durată",
+      "due": "De plată",
+      "subscriber": "Abonament",
+      "paid": "Achitat",
+      "reserve": "Rezervă locul",
+      "cancel": "Anulează rezervarea",
+      "method": "Metodă de plată",
+      "pay": "Plătește",
+      "exit": "Simulează ieșirea vehiculului",
+      "tariff": "Tarif demonstrativ: 5 lei prima oră, 3 lei pentru fiecare oră începută. O secundă reală corespunde unui minut simulat."
+    },
+    "methods": {
+      "mobile": "Telefon",
+      "card": "Card",
+      "paystation": "Automat de plată",
+      "exit-card": "Card la ieșire",
+      "account": "Cont · Free Flow",
+      "subscription": "Abonament"
+    },
+    "log": { "title": "Jurnal de evenimente", "empty": "Niciun eveniment încă. Simulați o intrare." },
+    "events": {
+      "anpr-entry": "ANPR intrare: {plate}",
+      "anpr-exit": "ANPR ieșire: {plate}",
+      "gate-open": "Bariera de {gate} s-a deschis pentru {plate}",
+      "parked": "{plate} a parcat pe {bay}",
+      "left": "{plate} a părăsit parcarea",
+      "payment": "Plată {amount} lei · {method} · {plate}",
+      "reserved": "Locul {bay} a fost rezervat",
+      "reservation-cancelled": "Rezervarea pentru {bay} a fost anulată",
+      "exit-requested": "{plate} pleacă de pe {bay}",
+      "free-flow-on": "Modul Free Flow a fost activat",
+      "free-flow-off": "Modul Free Flow a fost dezactivat",
+      "lot-full": "Parcare plină: intrare refuzată",
+      "no-vehicle": "Niciun vehicul disponibil pentru această acțiune"
+    },
+    "hotspots": {
+      "label": "Echipamente din scenă",
+      "empty": "Selectați un echipament, din scenă sau din listă, pentru a vedea ce rol are.",
+      "barrier": {
+        "title": "Barieră de intrare",
+        "text": "Controlează fizic accesul pe bandă. Se ridică după ce vehiculul a fost identificat și se închide după trecerea lui. Operatorul o poate deschide și manual, din software."
+      },
+      "terminal": {
+        "title": "Terminal de intrare",
+        "text": "Punctul de interacțiune al șoferului atunci când identificarea automată nu este suficientă: citește carduri și coduri QR, poate emite tichete și oferă legătura cu dispeceratul prin interfon."
+      },
+      "anpr": {
+        "title": "Cameră ANPR/LPR",
+        "text": "Citește numărul de înmatriculare și îl transmite sistemului, care îl compară cu abonamentele, rezervările și sesiunile deschise. Numărul devine credențialul vehiculului."
+      },
+      "paystation": {
+        "title": "Automat de plată",
+        "text": "Permite achitarea parcării înainte de întoarcerea la vehicul. Metodele de plată disponibile se stabilesc în funcție de configurația proiectului."
+      },
+      "sign": {
+        "title": "Indicator digital",
+        "text": "Afișează numărul de locuri libere, calculat din intrări, ieșiri și starea senzorilor. Valoarea din scenă este chiar numărul de locuri disponibile din simulare."
+      },
+      "sensor": {
+        "title": "Senzor de ocupare",
+        "text": "Detectează prezența unui vehicul pe loc și semnalizează starea: verde pentru liber, roșu pentru ocupat. Datele alimentează ghidarea și statisticile de ocupare."
+      },
+      "ev": {
+        "title": "Stație de încărcare EV",
+        "text": "Locurile cu încărcare pot fi incluse în aceeași platformă, astfel încât ocuparea și accesul la ele să fie urmărite împreună cu restul parcării."
+      },
+      "exit": {
+        "title": "Barieră de ieșire",
+        "text": "La ieșire, sistemul recunoaște vehiculul și verifică dacă sesiunea este achitată. Dacă plata lipsește, ea poate fi făcută pe loc, în funcție de echipamentul instalat."
+      }
+    }
+  },
+  "ecosystem": {
+    "eyebrow": "Ecosistemul de parcare",
+    "title": "Trei straturi care funcționează ca un singur sistem.",
+    "hardware": {
+      "name": "Hardware",
+      "short": "Echipamentele de pe bandă și din parcare, cu care interacționează șoferii.",
+      "title": "Infrastructură proiectată pentru operare continuă, adaptabilă diferitelor configurații și volume de trafic.",
+      "list": ["Bariere automate", "Terminale de intrare și ieșire", "Automate de plată", "Camere de recunoaștere a numerelor", "Cititoare de carduri și coduri QR", "Sisteme de intercom", "Indicatoare digitale", "Echipamente de monitorizare"],
+      "tablist": "Categorii de echipamente",
+      "modelNote": "Model 3D ilustrativ · nu reprezintă un produs anume",
+      "items": {
+        "barrier": {
+          "name": "Bariere automate",
+          "text": "Bariera controlează fizic trecerea pe bandă. Este comandată de terminal sau de software, se deschide după identificarea vehiculului și semnalizează starea prin indicatoare luminoase.",
+          "labels": ["Unitate de acționare", "Braț cu benzi reflectorizante", "Indicator de stare", "Carcasă"]
+        },
+        "terminal": {
+          "name": "Terminale de intrare și ieșire",
+          "text": "Terminalul reunește metodele de identificare disponibile pe bandă: tichet, card, cod QR sau număr de înmatriculare. Include afișaj pentru instrucțiuni și interfon pentru asistență de la distanță.",
+          "labels": ["Afișaj", "Cititor QR și card", "Interfon", "Fantă tichet"]
+        },
+        "paystation": {
+          "name": "Automate de plată",
+          "text": "Automatul calculează tariful pe baza duratei și acceptă metodele de plată configurate pentru proiect. Plata este asociată sesiunii, astfel încât ieșirea să decurgă fără oprire suplimentară.",
+          "labels": ["Ecran de operare", "Plată contactless", "Numerar", "Bon și rest"]
+        },
+        "anpr": {
+          "name": "Camere ANPR/LPR",
+          "text": "Camera citește numărul de înmatriculare la intrare și la ieșire. Numărul leagă între ele accesul, sesiunea de parcare, plata și drepturile vehiculului, cum ar fi un abonament sau o rezervare.",
+          "labels": ["Obiectiv", "Iluminator IR", "Stâlp de montaj"]
+        },
+        "signage": {
+          "name": "Indicatoare digitale",
+          "text": "Panourile de la intrare și de pe traseu afișează locurile disponibile și direcția către ele. Valorile provin din sistemul de management și se actualizează odată cu ocuparea.",
+          "labels": ["Simbol parcare", "Afișaj locuri libere", "Bază"]
+        },
+        "monitoring": {
+          "name": "Monitorizarea locurilor",
+          "text": "Senzorii detectează prezența vehiculului pe fiecare loc, iar indicatoarele luminoase arată de la distanță unde este liber. Aceleași date alimentează ghidarea și rapoartele de ocupare.",
+          "labels": ["Indicator luminos", "Senzor de prezență", "Marcaj loc"]
+        }
+      }
+    },
+    "software": {
+      "name": "Software de management",
+      "short": "Platforma din care operatorul vede și controlează întreaga activitate.",
+      "title": "Date operaționale transformate în decizii mai bune.",
+      "features": [
+        "Administrarea centralizată a parcărilor",
+        "Monitorizare în timp real",
+        "Configurarea tarifelor",
+        "Gestionarea abonamentelor și a drepturilor de acces",
+        "Monitorizarea stării echipamentelor",
+        "Rapoarte financiare",
+        "Analiza gradului de ocupare",
+        "Administrarea mai multor locații",
+        "Integrări prin API"
+      ],
+      "note": "Modelul de implementare, cloud sau local, și integrările disponibile se stabilesc pentru fiecare proiect.",
+      "cta": "Vezi produsele",
+      "dashboard": {
+        "title": "Panou de management · demonstrativ",
+        "simulated": "Simulare",
+        "occupancy": "Grad de ocupare",
+        "free": "Locuri libere",
+        "entries": "Intrări",
+        "exits": "Ieșiri",
+        "revenue": "Venituri",
+        "chart": "Evoluția ocupării",
+        "chartLabel": "Grafic al gradului de ocupare simulat. Valoarea curentă: {value}%.",
+        "transactions": "Tranzacții recente",
+        "colPlate": "Număr",
+        "colMethod": "Metodă",
+        "colAmount": "Sumă",
+        "noTransactions": "Nicio tranzacție încă",
+        "map": "Harta ocupării",
+        "equipment": "Stare echipamente",
+        "entryBarrier": "Barieră intrare",
+        "exitBarrier": "Barieră ieșire",
+        "anpr": "ANPR · ultima citire",
+        "payStation": "Automat de plată",
+        "open": "deschisă",
+        "closed": "închisă",
+        "active": "activ"
+      }
+    },
+    "digital": {
+      "name": "Servicii digitale",
+      "short": "Canalele prin care șoferii și partenerii folosesc parcarea de la distanță.",
+      "title": "O experiență digitală care conectează șoferii, operatorii și infrastructura de parcare.",
+      "features": [
+        { "title": "Rezervare online", "text": "Șoferul își asigură locul înainte de sosire și primește un credențial digital: cod QR sau numărul de înmatriculare." },
+        { "title": "Plăți mobile", "text": "Parcarea se achită de pe telefon înainte de ieșire, cu confirmare imediată." },
+        { "title": "Abonamente digitale", "text": "Abonamentele se contractează, se reînnoiesc și se administrează online, după regulile stabilite de operator." },
+        { "title": "Conturi de business", "text": "Companiile își administrează singure vehiculele și utilizatorii incluși în contract." },
+        { "title": "Validări pentru comercianți", "text": "Magazinele și partenerii acordă reduceri sau gratuități clienților, din portal, fără bonuri de hârtie." },
+        { "title": "Acces pentru oaspeții hotelurilor", "text": "Recepția emite un permis digital valabil pe durata șederii, transmis oaspetelui pe email." },
+        { "title": "Gestionarea vizitatorilor", "text": "Gazda înregistrează vizitatorul în avans, iar acesta intră pe baza invitației primite." },
+        { "title": "Notificări și confirmări", "text": "Confirmările de rezervare și de plată ajung la șofer imediat după tranzacție." },
+        { "title": "Integrarea serviciilor mobile", "text": "Serviciile pot fi conectate cu aplicații și sisteme existente, în funcție de proiect." }
+      ],
+      "cta": "Descoperă platforma digitală",
+      "phone": {
+        "label": "Ilustrație: două ecrane de aplicație mobilă, unul pentru rezervarea unui loc și unul cu un permis de acces sub formă de cod QR.",
+        "demo": "Demo",
+        "booking": "Rezervare",
+        "bookingTitle": "Parcare centru",
+        "arrival": "Sosire",
+        "departure": "Plecare",
+        "plate": "Vehicul",
+        "confirm": "Confirmă rezervarea",
+        "pass": "Permis vizitator",
+        "passTitle": "Acces 1 zi",
+        "valid": "Valabil astăzi"
+      }
+    }
+  },
+  "industriesSection": {
+    "eyebrow": "Industrii",
+    "title": "Fiecare locație are propriul ritm.",
+    "lead": "Un aeroport, un spital și un centru logistic folosesc parcarea în moduri diferite. Alegeți un sector pentru a vedea cum se schimbă configurația și ce soluții devin relevante.",
+    "tablist": "Selector de industrii",
+    "planLabel": "Plan de situație schematic pentru: {name}",
+    "legend": { "free": "Loc liber", "occupied": "Loc ocupat", "equipment": "Punct de control", "note": "Plan ilustrativ" },
+    "solutions": "Soluții relevante",
+    "more": "Detalii pentru acest sector"
+  },
+  "benefits": {
+    "eyebrow": "Beneficii",
+    "title": "Ce se schimbă în operarea de zi cu zi.",
+    "lead": "Rezultatele concrete depind de locație, de trafic și de configurația aleasă. Acestea sunt schimbările pe care le urmărim în fiecare proiect.",
+    "items": [
+      { "title": "Automatizarea proceselor repetitive", "text": "Emiterea tichetelor, verificarea abonamentelor și deschiderea barierelor nu mai depind de un operator prezent la fiecare bandă." },
+      { "title": "Mai puțin timp la acces și la plată", "text": "Identificarea după număr și plata făcută înainte de ieșire scurtează opririle de la bariere." },
+      { "title": "Vizibilitate asupra activității", "text": "Ocuparea, tranzacțiile și starea echipamentelor se văd în același loc, pe măsură ce se întâmplă." },
+      { "title": "Utilizarea eficientă a locurilor", "text": "Ghidarea și rezervările îndrumă vehiculele către locurile libere și scot la iveală zonele folosite prea puțin." },
+      { "title": "Administrare centralizată", "text": "Tarifele, drepturile de acces și rapoartele sunt gestionate dintr-o singură platformă, inclusiv pentru mai multe locații." },
+      { "title": "Operațiuni optimizate", "text": "Asistența de la distanță și alertele despre echipamente ajută echipa să intervină acolo unde este nevoie." },
+      { "title": "Infrastructură care crește odată cu proiectul", "text": "Se pot adăuga benzi, zone, metode de plată sau servicii digitale fără a înlocui sistemul de bază." },
+      { "title": "O experiență mai bună pentru șoferi", "text": "Instrucțiuni clare, mai multe moduri de plată și mai puține situații în care șoferul rămâne blocat la barieră." }
+    ]
+  },
+  "configurator": {
+    "eyebrow": "Configurator de soluții",
+    "title": "Aflați de ce componente are nevoie parcarea dumneavoastră.",
+    "lead": "Nouă întrebări scurte despre locație. La final primiți o recomandare orientativă, pe care o puteți trimite împreună cu o solicitare de ofertă.",
+    "disclaimer": "Recomandarea este orientativă și nu include prețuri. Configurația finală se stabilește după evaluarea amplasamentului.",
+    "progress": "Întrebarea {current} din {total}",
+    "back": "Înapoi",
+    "next": "Continuă",
+    "restart": "Reia",
+    "questions": {
+      "type": {
+        "title": "Ce tip de parcare administrați?",
+        "options": [
+          { "id": "retail", "label": "Centru comercial" },
+          { "id": "airport", "label": "Aeroport sau nod intermodal" },
+          { "id": "hotel", "label": "Hotel" },
+          { "id": "office", "label": "Clădire de birouri" },
+          { "id": "residential", "label": "Complex rezidențial" },
+          { "id": "hospital", "label": "Spital" },
+          { "id": "public", "label": "Parcare publică sau municipală" },
+          { "id": "logistics", "label": "Centru logistic" },
+          { "id": "other", "label": "Alt tip" }
+        ]
+      },
+      "size": {
+        "title": "Câte locuri de parcare există?",
+        "options": [
+          { "id": "s", "label": "Sub 100" },
+          { "id": "m", "label": "100 – 500" },
+          { "id": "l", "label": "500 – 1.500" },
+          { "id": "xl", "label": "Peste 1.500" }
+        ]
+      },
+      "lanes": {
+        "title": "Câte intrări și ieșiri sunt disponibile?",
+        "hint": "Numărați benzile, nu punctele de acces.",
+        "options": [
+          { "id": "few", "label": "1 – 2 benzi" },
+          { "id": "some", "label": "3 – 6 benzi" },
+          { "id": "many", "label": "Peste 6 benzi" }
+        ]
+      },
+      "existing": {
+        "title": "Există deja echipamente instalate?",
+        "options": [
+          { "id": "no", "label": "Nu, este un proiect nou" },
+          { "id": "partial", "label": "Da, dorim să le extindem" },
+          { "id": "yes", "label": "Da, dorim să le înlocuim" }
+        ]
+      },
+      "anpr": {
+        "title": "Este necesară recunoașterea numerelor?",
+        "options": [
+          { "id": "yes", "label": "Da, pentru toate vehiculele" },
+          { "id": "partial", "label": "Doar pentru abonați" },
+          { "id": "no", "label": "Nu" }
+        ]
+      },
+      "barrierFree": {
+        "title": "Doriți parcare fără bariere?",
+        "hint": "Operarea fără bariere depinde de legislația locală.",
+        "options": [
+          { "id": "yes", "label": "Da" },
+          { "id": "no", "label": "Nu, păstrăm barierele" },
+          { "id": "unsure", "label": "Nu știm încă" }
+        ]
+      },
+      "payments": {
+        "title": "Ce metode de plată sunt necesare?",
+        "hint": "Puteți alege mai multe.",
+        "options": [
+          { "id": "cash", "label": "Numerar la automat" },
+          { "id": "card", "label": "Card" },
+          { "id": "mobile", "label": "Plată de pe telefon" },
+          { "id": "online", "label": "Plată online în avans" },
+          { "id": "validation", "label": "Validări de la comercianți" }
+        ]
+      },
+      "digital": {
+        "title": "Aveți nevoie de rezervări și abonamente?",
+        "options": [
+          { "id": "both", "label": "Ambele" },
+          { "id": "reservations", "label": "Doar rezervări" },
+          { "id": "subscriptions", "label": "Doar abonamente" },
+          { "id": "none", "label": "Niciuna" }
+        ]
+      },
+      "sites": {
+        "title": "Administrați una sau mai multe locații?",
+        "options": [
+          { "id": "single", "label": "O singură locație" },
+          { "id": "multiple", "label": "Mai multe locații" }
+        ]
+      }
+    },
+    "result": {
+      "eyebrow": "Recomandare orientativă",
+      "title": "Pe baza răspunsurilor, acestea sunt componentele de luat în calcul.",
+      "solutions": "Soluții relevante",
+      "components": "Componente și servicii",
+      "disclaimer": "Această listă este un punct de plecare pentru discuție, nu o ofertă. Nu include prețuri.",
+      "send": "Trimite configurația și solicită o ofertă",
+      "formTitle": "Datele dumneavoastră de contact"
+    },
+    "components": {
+      "anprCameras": "Camere ANPR/LPR",
+      "signage": "Semnalizare și indicatoare digitale",
+      "barriers": "Bariere automate",
+      "terminals": "Terminale de intrare și ieșire",
+      "intercom": "Intercom",
+      "readers": "Cititoare de carduri și coduri QR",
+      "payStations": "Automate de plată",
+      "mobilePayment": "Plată mobilă și online",
+      "validations": "Portal de validări pentru comercianți",
+      "reservations": "Platformă de rezervări",
+      "subscriptions": "Abonamente digitale",
+      "management": "Software de management",
+      "multiSite": "Administrare multi-locație",
+      "guidance": "Ghidare și senzori de ocupare",
+      "guestAccess": "Acces digital pentru oaspeți"
+    },
+    "notes": {
+      "legal": "Operarea fără bariere, cu urmărirea plăților restante, se poate aplica doar acolo unde legislația locală o permite. Acest aspect se verifică la începutul proiectului.",
+      "compare": "Vă putem prezenta comparativ varianta cu bariere și cea Free Flow pentru amplasamentul dumneavoastră.",
+      "audit": "Compatibilitatea cu echipamentele existente se confirmă doar după o evaluare tehnică la fața locului.",
+      "lanes": "Pentru un număr mare de benzi, dimensionarea echipamentelor pornește de la o analiză a fluxurilor de trafic."
+    }
+  },
+  "form": {
+    "label": "Formular de solicitare ofertă",
+    "name": "Nume",
+    "company": "Companie",
+    "email": "Email",
+    "phone": "Telefon",
+    "projectType": "Tipul proiectului",
+    "spaces": "Număr aproximativ de locuri",
+    "message": "Mesaj",
+    "configuration": "Configurația trimisă",
+    "choose": "Alegeți",
+    "projectTypes": ["Parcare nouă", "Modernizarea unei parcări existente", "Extinderea sistemului actual", "Servicii digitale", "Service și mentenanță", "Altceva"],
+    "sizes": ["Sub 100", "100 – 500", "500 – 1.500", "Peste 1.500"],
+    "consent": "Sunt de acord cu prelucrarea datelor mele în scopul formulării unui răspuns, conform documentului",
+    "privacyLink": "Politica de confidențialitate",
+    "submit": "Trimite solicitarea",
+    "sending": "Se trimite…",
+    "required": "Câmpurile marcate cu * sunt obligatorii.",
+    "sentTitle": "Solicitarea a fost trimisă.",
+    "sentText": "Vă mulțumim. Vom reveni cu un răspuns la adresa de email indicată.",
+    "errors": {
+      "validation": "Verificați câmpurile marcate: numele, compania, o adresă de email validă, mesajul și acordul sunt obligatorii.",
+      "not_configured": "Formularul nu poate trimite mesaje în acest moment, deoarece serviciul de email nu este încă configurat. Mesajul dumneavoastră NU a fost trimis.",
+      "network": "Conexiunea a eșuat și mesajul nu a fost trimis. Verificați conexiunea la internet și încercați din nou.",
+      "send_failed": "Mesajul nu a putut fi trimis. Încercați din nou peste câteva minute."
+    }
+  },
+  "cta": {
+    "title": "Discutați cu noi despre parcarea dumneavoastră.",
+    "text": "Spuneți-ne ce administrați și ce doriți să schimbați. Revenim cu o propunere de configurație și cu pașii următori.",
+    "primary": "Solicită o ofertă",
+    "secondary": "Vezi soluțiile"
+  },
+  "common": {
+    "breadcrumb": "Fir de navigare",
+    "home": "Acasă",
+    "overview": "Descrierea soluției",
+    "howItWorks": "Cum funcționează",
+    "features": "Funcționalități principale",
+    "benefits": "Beneficii operaționale",
+    "equipment": "Echipamente asociate",
+    "industries": "Industrii relevante",
+    "related": "Soluții conexe",
+    "context": "Contextul",
+    "challenges": "Provocări frecvente",
+    "approach": "Cum răspundem",
+    "solutionsFor": "Soluții potrivite",
+    "readMore": "Detalii",
+    "note": "Notă",
+    "ctaConsult": "Solicită consultanță",
+    "illustrative": "Plan ilustrativ",
+    "equipmentNames": {
+      "barrier": "Bariere automate",
+      "entry-terminal": "Terminale de intrare",
+      "exit-terminal": "Terminale de ieșire",
+      "pay-station": "Automate de plată",
+      "anpr-camera": "Camere ANPR/LPR",
+      "reader": "Cititoare de carduri și QR",
+      "intercom": "Intercom",
+      "signage": "Indicatoare digitale",
+      "bay-sensor": "Senzori de ocupare",
+      "ev-charger": "Stații de încărcare EV",
+      "validator": "Validatoare",
+      "handheld": "Terminale portabile"
+    }
+  },
+  "pages": {
+    "solutions": {
+      "metaTitle": "Soluții de parcare inteligentă",
+      "metaDescription": "Douăsprezece soluții pentru controlul accesului, plată, ghidare și managementul parcărilor, de la PARCS și Free Flow la management centralizat în cloud.",
+      "eyebrow": "Soluții",
+      "title": "Douăsprezece soluții, un singur ecosistem.",
+      "lead": "Fiecare soluție răspunde unei nevoi operaționale precise și poate fi combinată cu celelalte, pe măsură ce parcarea evoluează."
+    },
+    "industries": {
+      "metaTitle": "Soluții de parcare pe industrii",
+      "metaDescription": "Sisteme de parcare configurate pentru aeroporturi, centre comerciale, hoteluri, birouri, spitale, municipalități, logistică și alte sectoare.",
+      "eyebrow": "Industrii",
+      "title": "Configurat pentru felul în care funcționează locația.",
+      "lead": "Tipurile de utilizatori, vârfurile de trafic și regulile de acces diferă de la un sector la altul. Soluția se adaptează lor."
+    },
+    "products": {
+      "metaTitle": "Produse: hardware și software de management",
+      "metaDescription": "Echipamente de acces și plată, software de management al parcărilor și servicii digitale, prezentate printr-un model 3D și un dashboard demonstrativ.",
+      "eyebrow": "Produse",
+      "title": "Echipamente, software și servicii care lucrează împreună.",
+      "lead": "Portofoliul acoperă tot lanțul: ce se întâmplă pe bandă, ce vede operatorul și ce poate face șoferul de pe telefon."
+    },
+    "platform": {
+      "metaTitle": "Platformă digitală pentru parcări",
+      "metaDescription": "Rezervări online, plăți mobile, abonamente digitale, validări pentru comercianți și acces pentru oaspeți, conectate la sistemul de management al parcării.",
+      "eyebrow": "Platformă digitală",
+      "title": "Parcarea, disponibilă înainte ca șoferul să ajungă la barieră.",
+      "lead": "Serviciile digitale mută rezervarea, plata și administrarea abonamentelor în afara parcării, păstrând legătura cu echipamentele din teren.",
+      "audiencesTitle": "Cine folosește platforma",
+      "audiences": [
+        { "title": "Șoferii", "text": "Rezervă, plătesc și își administrează abonamentul fără să depindă de un ghișeu sau de un automat." },
+        { "title": "Operatorii", "text": "Stabilesc regulile, tarifele și disponibilitatea și urmăresc utilizarea din platforma de management." },
+        { "title": "Partenerii", "text": "Comercianții, hotelurile și companiile acordă validări și administrează accesul pentru clienții, oaspeții și angajații lor." }
+      ],
+      "note": "Disponibilitatea fiecărui serviciu și a aplicațiilor mobile se confirmă pentru fiecare proiect."
+    },
+    "contact": {
+      "metaTitle": "Contact și solicitare de ofertă",
+      "metaDescription": "Trimiteți detaliile proiectului dumneavoastră de parcare și primiți o propunere de configurație.",
+      "eyebrow": "Contact",
+      "title": "Spuneți-ne despre proiectul dumneavoastră.",
+      "lead": "Cu cât știm mai multe despre locație, cu atât răspunsul nostru va fi mai precis.",
+      "detailsTitle": "Date de contact",
+      "detailsPending": "Datele de identificare și de contact ale companiei vor fi publicate aici după confirmare.",
+      "nextTitle": "Ce urmează",
+      "next": ["Analizăm informațiile primite.", "Vă contactăm pentru clarificări și, dacă este cazul, pentru o vizită la amplasament.", "Primiți o propunere de configurație și o ofertă."],
+      "configuratorHint": "Nu știți încă ce vă trebuie?",
+      "configuratorLink": "Folosiți configuratorul de soluții"
+    },
+    "notFound": {
+      "title": "Pagina nu a fost găsită.",
+      "text": "Adresa nu există sau a fost mutată.",
+      "back": "Înapoi la pagina principală"
+    }
+  }
+}

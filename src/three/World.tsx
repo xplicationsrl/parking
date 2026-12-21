@@ -6,6 +6,7 @@ import { useFrame, useThree, type ThreeEvent } from "@react-three/fiber";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { BAYS, BAY_D, BAY_W, ENTRY_X, EXIT_X, EQUIPMENT, GATE_Z, type BayStatus } from "@/sim/layout";
+import { ACCENT, useSceneBackground } from "./themeColors";
 import { GROUND, LAMPS, makeFacadeTextures, makeGroundTexture } from "./textures";
 import { AnprCamera, Barrier, EvCharger, LampPost, PayStation, SignTotem, Terminal, mats } from "./Equipment";
 
@@ -27,11 +28,12 @@ export function Lights({ quality }: { quality: Quality }) {
       pmrem.dispose();
     };
   }, [gl, scene]);
+  const bg = useSceneBackground();
   const size = quality === "high" ? 2048 : 1024;
   return (
     <>
-      <color attach="background" args={[BG]} />
-      <fog attach="fog" args={[BG, 75, 190]} />
+      <color attach="background" args={[bg]} />
+      <fog attach="fog" args={[bg, 75, 190]} />
       <hemisphereLight args={[0x7f9cc4, 0x161b21, 0.7]} />
       <directionalLight
         position={[-34, 30, 22]}
@@ -54,7 +56,7 @@ const STATUS_COLOR: Record<BayStatus, THREE.Color> = {
   occupied: new THREE.Color(0xef4444),
   reserved: new THREE.Color(0xf5b83d),
 };
-const SELECT_COLOR = new THREE.Color(0x00d4ff);
+const SELECT_COLOR = ACCENT;
 
 export interface WorldProps {
   quality: Quality;

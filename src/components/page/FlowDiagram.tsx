@@ -26,7 +26,7 @@ export function FlowDiagram({ steps }: { steps: (TitledText & { icon: FlowIcon }
     <ol className="relative grid gap-y-10 md:grid-flow-col md:auto-cols-fr md:gap-x-6">
       <li aria-hidden="true" className="pointer-events-none absolute left-7 top-0 hidden h-14 md:block md:right-7">
         <span className="absolute inset-x-0 top-1/2 h-px bg-white/15" />
-        <span className="flow-pulse absolute top-1/2 h-[3px] w-16 -translate-y-1/2 rounded-full bg-accent shadow-[0_0_14px_#00d4ff]" />
+        <span className="flow-pulse absolute top-1/2 h-[3px] w-16 -translate-y-1/2 rounded-full bg-accent shadow-[0_0_14px_var(--color-accent)]" />
       </li>
       {steps.map((s, i) => {
         const Icon = ICONS[s.icon] ?? Check;

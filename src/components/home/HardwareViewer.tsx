@@ -45,7 +45,7 @@ export function HardwareViewer() {
         ))}
       </div>
       <div id="hw-panel" role="tabpanel" aria-labelledby={`hw-tab-${id}`}>
-        <div className="relative h-[24rem] overflow-hidden rounded-2xl bg-[#0f161f] text-fg sm:h-[30rem] lg:h-[34rem]">
+        <div className="relative h-[24rem] overflow-hidden rounded-2xl bg-[var(--color-deep)] text-fg sm:h-[30rem] lg:h-[34rem]">
           <NearViewport className="absolute inset-0">
               <HardwareCanvas id={id} labels={labels} label={t(`items.${id}.name`)} />
           </NearViewport>

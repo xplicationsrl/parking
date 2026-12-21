@@ -92,7 +92,7 @@ export function Journey() {
             <JourneyCanvas progress={progress} sim={sim} label={t("sceneLabel")} signLabel={t("signLabel")} />
         </NearViewport>
         <div
-          className={`pointer-events-none absolute inset-0 transition-opacity duration-700 ${step >= 2 && step <= 4 ? "opacity-100" : "opacity-60"} bg-[linear-gradient(180deg,rgba(11,16,23,0.92)_0%,rgba(11,16,23,0.35)_42%,rgba(11,16,23,0.35)_58%,rgba(11,16,23,0.9)_100%)] lg:bg-[linear-gradient(90deg,rgba(11,16,23,0.94)_0%,rgba(11,16,23,0.6)_30%,rgba(11,16,23,0)_56%)]`}
+          className={`pointer-events-none absolute inset-0 transition-opacity duration-700 ${step >= 2 && step <= 4 ? "opacity-100" : "opacity-60"} bg-[linear-gradient(180deg,rgb(var(--ink-rgb)/0.92)_0%,rgb(var(--ink-rgb)/0.35)_42%,rgb(var(--ink-rgb)/0.35)_58%,rgb(var(--ink-rgb)/0.9)_100%)] lg:bg-[linear-gradient(90deg,rgb(var(--ink-rgb)/0.94)_0%,rgb(var(--ink-rgb)/0.6)_30%,rgb(var(--ink-rgb)/0)_56%)]`}
         />
 
         <div className="wrap relative flex h-full flex-col pt-24 lg:justify-center lg:pt-16">
@@ -185,7 +185,7 @@ export function Journey() {
 
           {/* 4 — servicii digitale */}
           <div className={`absolute bottom-0 transition-[opacity,transform] duration-500 lg:bottom-auto lg:right-8 lg:top-0 lg:-translate-y-1/2 ${step === 3 ? "opacity-100" : "translate-y-3 opacity-0"}`}>
-            <div className="w-[min(78vw,17.5rem)] rounded-[2rem] border border-white/15 bg-[#0d141c] p-2.5 shadow-2xl">
+            <div className="w-[min(78vw,17.5rem)] rounded-[2rem] border border-white/15 bg-[var(--color-deep)] p-2.5 shadow-2xl">
               <div className="rounded-[1.5rem] bg-surface p-4">
                 <div className="flex items-center justify-between">
                   <SquareParking size={20} className="text-accent" aria-hidden="true" />

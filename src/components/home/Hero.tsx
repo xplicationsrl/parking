@@ -58,7 +58,7 @@ export function Hero() {
             <HeroCanvas sim={sim} label={t("sceneLabel")} signLabel={t("signLabel")} onReady={() => window.setTimeout(() => setReady(true), 250)} />
           </div>
         )}
-        <div data-hero-shade className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#0b1017_0%,rgba(11,16,23,0.55)_34%,rgba(11,16,23,0)_60%,rgba(11,16,23,0.85)_100%)] lg:bg-[linear-gradient(90deg,#0b1017_0%,rgba(11,16,23,0.86)_26%,rgba(11,16,23,0)_58%),linear-gradient(0deg,rgba(11,16,23,0.9)_0%,rgba(11,16,23,0)_26%)]" />
+        <div data-hero-shade className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,var(--color-ink)_0%,rgb(var(--ink-rgb)/0.55)_34%,rgb(var(--ink-rgb)/0)_60%,rgb(var(--ink-rgb)/0.85)_100%)] lg:bg-[linear-gradient(90deg,var(--color-ink)_0%,rgb(var(--ink-rgb)/0.86)_26%,rgb(var(--ink-rgb)/0)_58%),linear-gradient(0deg,rgb(var(--ink-rgb)/0.9)_0%,rgb(var(--ink-rgb)/0)_26%)]" />
       </div>
 
       <div className="wrap pointer-events-none flex flex-1 flex-col pt-28 lg:justify-center lg:pt-24">

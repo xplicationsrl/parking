@@ -7,7 +7,7 @@ export function PhoneMock() {
   const cells = Array.from({ length: 49 }, (_, i) => ((i * 7 + (i % 5) * 3 + Math.floor(i / 7)) % 3 === 0 ? 1 : 0));
   return (
     <div className="mx-auto flex w-full max-w-[34rem] items-start justify-center gap-4 sm:gap-6" role="img" aria-label={t("label")}>
-      <div className="w-1/2 max-w-[15.5rem] rounded-[2rem] border border-paper-line bg-white p-2 shadow-[0_30px_60px_-30px_rgba(11,16,23,0.35)]">
+      <div className="w-1/2 max-w-[15.5rem] rounded-[2rem] border border-paper-line bg-white p-2 shadow-[0_30px_60px_-30px_rgb(var(--ink-rgb)/0.35)]">
         <div className="rounded-[1.55rem] bg-paper p-4 text-paper-ink">
           <div className="flex items-center justify-between">
             <SquareParking size={18} aria-hidden="true" />
@@ -34,7 +34,7 @@ export function PhoneMock() {
           </p>
         </div>
       </div>
-      <div className="mt-10 w-1/2 max-w-[15.5rem] rounded-[2rem] border border-white/10 bg-[#0d141c] p-2 shadow-[0_30px_60px_-30px_rgba(11,16,23,0.6)]">
+      <div className="mt-10 w-1/2 max-w-[15.5rem] rounded-[2rem] border border-white/10 bg-[var(--color-deep)] p-2 shadow-[0_30px_60px_-30px_rgb(var(--ink-rgb)/0.6)]">
         <div className="rounded-[1.55rem] bg-surface p-4 text-fg">
           <div className="flex items-center justify-between">
             <QrCode size={18} className="text-accent" aria-hidden="true" />

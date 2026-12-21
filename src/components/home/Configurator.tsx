@@ -200,7 +200,7 @@ export function Configurator({ solutions }: { solutions: SolutionRef[] }) {
                     return (
                       <li key={id} className="border-t border-paper-line">
                         <Link href={{ pathname: "/solutions/[slug]", params: { slug: s.slug } }} className="group grid gap-1 py-3 sm:grid-cols-[14rem_1fr_auto] sm:items-center sm:gap-5">
-                          <span className="font-display text-lg group-hover:text-[#0a6e86]">{s.name}</span>
+                          <span className="font-display text-lg group-hover:text-[var(--color-accent-deep)]">{s.name}</span>
                           <span className="text-sm text-paper-muted">{s.short}</span>
                           <ArrowRight size={15} className="hidden sm:block" aria-hidden="true" />
                         </Link>

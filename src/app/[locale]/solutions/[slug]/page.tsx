@@ -139,7 +139,7 @@ export default async function Page({ params }: Props) {
                 const ind = getIndustry(locale, id);
                 return (
                   <li key={id} className="border-t border-paper-line">
-                    <Link href={{ pathname: "/industries/[slug]", params: { slug: ind.slug } }} className="group flex items-center justify-between py-3.5 text-lg hover:text-[#0a6e86]">
+                    <Link href={{ pathname: "/industries/[slug]", params: { slug: ind.slug } }} className="group flex items-center justify-between py-3.5 text-lg hover:text-[var(--color-accent-deep)]">
                       {ind.name}
                       <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" aria-hidden="true" />
                     </Link>
@@ -157,7 +157,7 @@ export default async function Page({ params }: Props) {
               return (
                 <li key={id} className="border-b border-paper-line md:border-b-0 md:border-l md:first:border-l-0">
                   <Link href={{ pathname: "/solutions/[slug]", params: { slug: r.slug } }} className="group block py-6 md:px-8">
-                    <span className="flex items-center gap-2 font-display text-xl group-hover:text-[#0a6e86]">
+                    <span className="flex items-center gap-2 font-display text-xl group-hover:text-[var(--color-accent-deep)]">
                       {r.name} <ArrowRight size={16} aria-hidden="true" />
                     </span>
                     <span className="mt-2 block text-sm leading-relaxed text-paper-muted">{r.short}</span>

@@ -95,9 +95,9 @@ export function LiveDashboard() {
             {[0.25, 0.5, 0.75].map((g) => (
               <line key={g} x1="0" x2={W} y1={H - g * H} y2={H - g * H} stroke="#fff" strokeOpacity="0.07" />
             ))}
-            <polygon points={`0,${H} ${pts} ${lastX},${H}`} fill="#00D4FF" fillOpacity="0.12" />
-            <polyline points={pts} fill="none" stroke="#00D4FF" strokeWidth="1.6" strokeLinejoin="round" />
-            <circle cx={lastX} cy={H - history[history.length - 1] * H} r="3" fill="#00D4FF" />
+            <polygon points={`0,${H} ${pts} ${lastX},${H}`} fill="var(--color-accent)" fillOpacity="0.12" />
+            <polyline points={pts} fill="none" stroke="var(--color-accent)" strokeWidth="1.6" strokeLinejoin="round" />
+            <circle cx={lastX} cy={H - history[history.length - 1] * H} r="3" fill="var(--color-accent)" />
           </svg>
           <p className="mt-4 text-[0.7rem] text-muted">{t("transactions")}</p>
           <table className="mt-2 w-full text-left text-[0.8rem]">

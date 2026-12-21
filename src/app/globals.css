@@ -1,12 +1,18 @@
 @import "tailwindcss";
 
-@theme inline {
+/* Culorile sunt variabile CSS reale (nu „inline”), pentru ca paleta să poată fi
+   schimbată la rulare din panoul de selecție — vezi src/theme/palettes.ts. */
+@theme {
   --color-ink: #0b1017;
+  --color-deep: #0f161f;
   --color-surface: #141d28;
   --color-line: #233040;
   --color-fg: #f5f7fa;
   --color-muted: #94a3b8;
   --color-accent: #00d4ff;
+  --color-accent-hi: #5fe4ff;
+  --color-accent-deep: #0a6e86;
+  --color-on-accent: #04141a;
   --color-free: #22c55e;
   --color-busy: #ef4444;
   --color-hold: #f5b83d;
@@ -14,22 +20,29 @@
   --color-paper-ink: #0b1017;
   --color-paper-muted: #4b5a6b;
   --color-paper-line: #d9dfe6;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --breakpoint-3xl: 1800px;
 }
 
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+:root {
+  --ink-rgb: 11 16 23;
+}
+
 html {
-  background: #0b1017;
+  background: var(--color-ink);
   color-scheme: dark;
   scroll-padding-top: 5rem;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: #0b1017;
-  color: #f5f7fa;
+  background: var(--color-ink);
+  color: var(--color-fg);
   font-family: var(--font-sans);
   font-feature-settings: "cv11", "ss01";
   text-rendering: optimizeLegibility;
@@ -51,14 +64,14 @@ p {
 }
 
 :focus-visible {
-  outline: 2px solid #00d4ff;
+  outline: 2px solid var(--color-accent);
   outline-offset: 3px;
   border-radius: 4px;
 }
 
 ::selection {
-  background: #00d4ff;
-  color: #0b1017;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
 }
 
 @layer components {
@@ -76,7 +89,7 @@ p {
     color: var(--color-accent);
   }
   .paper .eyebrow {
-    color: #0a6e86;
+    color: var(--color-accent-deep);
   }
   .h-display {
     font-family: var(--font-display);
@@ -133,10 +146,10 @@ p {
   }
   .btn-primary {
     background: var(--color-accent);
-    color: #04141a;
+    color: var(--color-on-accent);
   }
   .btn-primary:hover {
-    background: #5fe4ff;
+    background: var(--color-accent-hi);
   }
   .btn-ghost {
     border: 1px solid rgb(255 255 255 / 0.22);
@@ -147,7 +160,7 @@ p {
     color: var(--color-accent);
   }
   .paper .btn-ghost {
-    border-color: rgb(11 16 23 / 0.25);
+    border-color: rgb(var(--ink-rgb) / 0.25);
     color: var(--color-paper-ink);
   }
   .paper .btn-ghost:hover {
@@ -160,7 +173,7 @@ p {
     color: var(--color-paper);
   }
   .paper .btn-primary:hover {
-    background: #1d2a3a;
+    background: var(--color-line);
   }
   .sim-tag {
     display: inline-flex;

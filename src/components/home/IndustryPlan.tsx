@@ -4,7 +4,7 @@ import type { IndustryId } from "@/content/types";
 /* Planuri de situație schematice, originale — câte unul pentru fiecare industrie.
    Vedere de sus, 400 × 260. Culorile indică starea locurilor și echipamentele. */
 
-const C = { line: "#3b4a5c", fill: "#18222e", road: "#1c2530", free: "#22C55E", busy: "#EF4444", accent: "#00D4FF", hold: "#F5B83D", water: "#12344a", green: "#173225" };
+const C = { line: "#3b4a5c", fill: "#18222e", road: "#1c2530", free: "#22C55E", busy: "#EF4444", accent: "var(--color-accent)", hold: "#F5B83D", water: "#12344a", green: "#173225" };
 
 function Bays({ x, y, cols, rows = 1, w = 9, h = 16, gap = 2, seed = 1, long = false }: { x: number; y: number; cols: number; rows?: number; w?: number; h?: number; gap?: number; seed?: number; long?: boolean }) {
   const out: ReactNode[] = [];
@@ -216,7 +216,7 @@ const PLANS: Record<IndustryId, ReactNode> = {
 export function IndustryPlan({ id, title, className = "" }: { id: IndustryId; title: string; className?: string }) {
   return (
     <svg viewBox="0 0 400 260" className={className} role="img" aria-label={title}>
-      <rect width="400" height="260" fill="#0f161f" />
+      <rect width="400" height="260" fill="var(--color-deep)" />
       {PLANS[id]}
     </svg>
   );

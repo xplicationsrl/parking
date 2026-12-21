@@ -121,7 +121,7 @@ export function Demo() {
           {/* Scena */}
           <div>
             <div
-              className={`relative h-[58svh] min-h-[22rem] overflow-hidden rounded-2xl border bg-[#0b1017] transition-colors lg:h-[40rem] ${active ? "border-accent/60" : "border-white/10"}`}
+              className={`relative h-[58svh] min-h-[22rem] overflow-hidden rounded-2xl border bg-ink transition-colors lg:h-[40rem] ${active ? "border-accent/60" : "border-white/10"}`}
               onPointerDown={() => setActive(true)}
               onPointerLeave={() => setActive(false)}
             >

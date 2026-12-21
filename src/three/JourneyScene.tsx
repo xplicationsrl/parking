@@ -8,6 +8,7 @@ import { J, JOURNEY_BAY } from "@/sim/journey";
 import { BAYS, EQUIPMENT, entryGateS, entryPath, entryStopS, exitPath, exitStopS, pathAt, reversePath, type Path } from "@/sim/layout";
 import { Cars, type RenderCar } from "./Cars";
 import { Lights, World, type Quality } from "./World";
+import { accentMaterial } from "./themeColors";
 
 const ramp = (p: number, a: number, b: number) => Math.max(0, Math.min(1, (p - a) / (b - a)));
 const ease = (t: number) => t * t * (3 - 2 * t);
@@ -71,7 +72,7 @@ export function JourneyScene({
   const list = useMemo(() => [...sim.cars, hero], [sim, hero]);
   const routeGeo = useMemo(() => ribbon(paths.pin, 0.16), [paths]);
   const routeMat = useMemo(
-    () => new THREE.MeshBasicMaterial({ color: 0x00d4ff, transparent: true, opacity: 0, toneMapped: false, depthWrite: false, side: THREE.DoubleSide }),
+    () => accentMaterial({ transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide }),
     [],
   );
   const state = useRef({ p: 0, s: 0 });

@@ -6,6 +6,8 @@ import { useFrame, useThree } from "@react-three/fiber";
 import { OrbitControls, RoundedBox } from "@react-three/drei";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { Projector } from "./Projector";
+import { useScenePanel } from "./themeColors";
+import { useTheme } from "@/theme/store";
 import { AnprCamera, Barrier, PayStation, SignTotem, Terminal, mats } from "./Equipment";
 
 export type HardwareId = "barrier" | "terminal" | "paystation" | "anpr" | "signage" | "monitoring";
@@ -60,6 +62,8 @@ function Monitoring() {
 }
 
 export function HardwareScene({ id, labelEls, reduced }: { id: HardwareId; labelEls: RefObject<(HTMLElement | null)[]>; reduced: boolean }) {
+  const panel = useScenePanel();
+  const surface = useTheme().palette.surface;
   const { gl, scene, camera } = useThree();
   const group = useRef<THREE.Group>(null);
   const def = HARDWARE[id];
@@ -101,14 +105,14 @@ export function HardwareScene({ id, labelEls, reduced }: { id: HardwareId; label
 
   return (
     <>
-      <color attach="background" args={["#0f161f"]} />
+      <color attach="background" args={[panel]} />
       <hemisphereLight args={[0xbfd4ff, 0x10151b, 0.9]} />
       <directionalLight position={[4, 7, 5]} intensity={2.4} castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.0005}>
         <orthographicCamera attach="shadow-camera" args={[-6, 6, 6, -6, 0.5, 30]} />
       </directionalLight>
       <mesh rotation-x={-Math.PI / 2} receiveShadow>
         <circleGeometry args={[9, 64]} />
-        <meshStandardMaterial color="#121a24" roughness={0.9} />
+        <meshStandardMaterial color={surface} roughness={0.9} />
       </mesh>
       <group ref={group}>
         {id === "barrier" && <Barrier position={[0, 0, 0]} open={open} />}

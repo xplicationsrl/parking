@@ -5,12 +5,20 @@ import { useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import { RoundedBox } from "@react-three/drei";
 import { makeStripeTexture } from "./textures";
+import { ACCENT, accentMaterial } from "./themeColors";
 
 /* Echipamente de parcare modelate procedural. Proporțiile sunt generice,
    nu reproduc produsele unui anumit producător. */
 
-let _m: ReturnType<typeof create> | null = null;
+let _m: ReturnType<typeof build> | null = null;
 function create() {
+  const m = build();
+  // materialele de accent folosesc aceeași instanță de culoare, legată de paletă
+  m.screen.emissive = ACCENT;
+  m.cyan.color = ACCENT;
+  return m;
+}
+function build() {
   return {
     housing: new THREE.MeshStandardMaterial({ color: 0x2b3038, metalness: 0.7, roughness: 0.38 }),
     housingLight: new THREE.MeshStandardMaterial({ color: 0xc9ced4, metalness: 0.75, roughness: 0.32 }),
@@ -181,8 +189,8 @@ export function AnprCamera({
   const beam = useRef<THREE.Mesh>(null);
   const beamMat = useMemo(
     () =>
-      new THREE.MeshBasicMaterial({
-        color: 0x00d4ff,
+      accentMaterial({
+        toneMapped: true,
         transparent: true,
         opacity: 0,
         depthWrite: false,

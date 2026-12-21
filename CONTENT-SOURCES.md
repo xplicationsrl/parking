@@ -58,7 +58,7 @@ domeniului, nu specificații ale unui anumit producător.
 ## 3. Informații care necesită confirmarea beneficiarului
 
 ### Identitate și date legale
-- [ ] Denumirea brandului — `Parkora` este un **nume provizoriu** (`src/site.config.ts`); nu a fost verificată disponibilitatea ca marcă sau domeniu
+- [ ] Denumirea brandului — `ParkSpace` este un **nume provizoriu** (`src/site.config.ts`); nu a fost verificată disponibilitatea ca marcă sau domeniu
 - [ ] Logo final (cel actual este un simbol provizoriu original)
 - [ ] Denumirea juridică, CUI, nr. Registrul Comerțului, sediu
 - [ ] Telefon, email, program, adresă (în prezent neafișate)

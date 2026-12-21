@@ -1,4 +1,4 @@
-# Parkora — website Smart Parking
+# ParkSpace — website Smart Parking
 
 Website B2B pentru sisteme inteligente de parcare: scenă 3D interactivă,
 parcurs sincronizat cu scroll-ul, simulator, configurator de soluții și
@@ -57,6 +57,20 @@ doar `messages/*.json` sau `src/content/**`.
   producător și nu folosesc asset-uri externe.
 - Fără WebGL se afișează un plan 2D al parcării; `prefers-reduced-motion`
   oprește animațiile automate.
+
+## Alegerea paletei și a logo-ului (unealtă temporară)
+
+Butonul „Paletă și logo” din colțul din dreapta-jos schimbă pe loc culorile și
+logo-ul pe tot site-ul, inclusiv în scenele 3D; alegerea se păstrează în browser.
+
+- paletele și lista de logo-uri: `src/theme/palettes.ts`
+- desenele logo-urilor: `src/components/ui/Logo.tsx`
+- panoul: `src/theme/ThemePicker.tsx`
+
+După alegere: valorile paletei alese se copiază în blocul `@theme` din
+`src/app/globals.css`, iar `<ThemePicker />` și scriptul `THEME_BOOT` se scot din
+`src/app/[locale]/layout.tsx`. Cadrele statice din Hero și `src/app/icon.svg`
+folosesc încă varianta inițială și trebuie regenerate atunci.
 
 ## Publicare pe GitHub Pages
 

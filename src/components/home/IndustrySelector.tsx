@@ -59,7 +59,7 @@ export function IndustrySelector({ items }: { items: IndustryCard[] }) {
                 } lg:border-paper-line`}
               >
                 {it.name}
-                <span className={`hidden size-2 rounded-full bg-[#0a6e86] transition-opacity lg:block ${id === it.id ? "opacity-100" : "opacity-0"}`} />
+                <span className={`hidden size-2 rounded-full bg-[var(--color-accent-deep)] transition-opacity lg:block ${id === it.id ? "opacity-100" : "opacity-0"}`} />
               </button>
             ))}
           </div>
@@ -94,7 +94,7 @@ export function IndustrySelector({ items }: { items: IndustryCard[] }) {
               <ul className="mt-2">
                 {cur.solutions.map((s) => (
                   <li key={s.slug} className="border-t border-paper-line">
-                    <Link href={{ pathname: "/solutions/[slug]", params: { slug: s.slug } }} className="group flex items-center justify-between py-2.5 text-[0.95rem] hover:text-[#0a6e86]">
+                    <Link href={{ pathname: "/solutions/[slug]", params: { slug: s.slug } }} className="group flex items-center justify-between py-2.5 text-[0.95rem] hover:text-[var(--color-accent-deep)]">
                       {s.name}
                       <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" aria-hidden="true" />
                     </Link>

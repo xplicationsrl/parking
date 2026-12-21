@@ -132,7 +132,7 @@ export function ContactForm({ configuration, tone = "dark" }: { configuration?: 
       </div>
       <div className="sm:col-span-2">
         <label className={`flex items-start gap-3 text-sm ${paper ? "text-paper-muted" : "text-muted"}`}>
-          <input type="checkbox" name="consent" required className="mt-0.5 size-5 shrink-0 accent-[#00D4FF]" aria-invalid={invalid.includes("consent") || undefined} />
+          <input type="checkbox" name="consent" required className="mt-0.5 size-5 shrink-0 accent-[var(--color-accent)]" aria-invalid={invalid.includes("consent") || undefined} />
           <span>
             {t("consent")}{" "}
             <Link href="/privacy" className={`underline underline-offset-2 ${paper ? "text-paper-ink" : "text-fg"}`}>
